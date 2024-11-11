@@ -1,1 +1,1 @@
-Welcome to the First_satellite wiki!
+Страница, посвященная школьному проекту
